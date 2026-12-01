@@ -1,0 +1,1 @@
+# shidex-corp
