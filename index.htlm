@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shidex Corp — solutions professionnelles et accompagnement stratégique.">
+  <title>Shidex Corp — Solutions professionnelles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Accueil Shidex Corp">
+        <span class="brand-mark">S</span>
+        <span>SHIDEX <strong>CORP</strong></span>
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <a href="#expertise">Expertise</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Nous contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow"><i></i>Votre partenaire stratégique</p>
+          <h1>Construisons des solutions qui font <em>progresser.</em></h1>
+          <p class="hero-text">
+            Shidex Corp accompagne les entreprises avec exigence, clarté
+            et une vision tournée vers des résultats durables.
+          </p>
+          <div class="actions">
+            <a class="button" href="#expertise">Découvrir nos services <span>↗</span></a>
+            <a class="text-link" href="#apropos">Notre approche <b>→</b></a>
+          </div>
+        </div>
+
+        <div class="visual" aria-hidden="true">
+          <div class="orb"></div>
+          <div class="glass">
+            <div class="glass-top"><span>PERFORMANCE</span><i></i></div>
+            <div class="metric">98<span>%</span></div>
+            <p>Niveau de satisfaction</p>
+            <div class="chart">
+              <b></b><b></b><b></b><b></b><b></b><b></b><b></b>
+            </div>
+          </div>
+          <div class="mini">
+            <i>✓</i>
+            <div><strong>Objectifs atteints</strong><small>Résultats mesurables</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="expertise">
+      <div class="container">
+        <div class="heading">
+          <div>
+            <p class="eyebrow dark"><i></i>Notre expertise</p>
+            <h2>Des solutions pensées pour <em>impact.</em></h2>
+          </div>
+          <p>
+            Nous associons stratégie, expertise opérationnelle et technologie
+            pour répondre aux enjeux de votre organisation.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article>
+            <span>01</span>
+            <div class="icon">↗</div>
+            <h3>Conseil stratégique</h3>
+            <p>Clarifiez vos priorités, structurez vos décisions et construisez une feuille de route ambitieuse.</p>
+            <a href="#contact">En savoir plus <b>→</b></a>
+          </article>
+
+          <article class="featured">
+            <span>02</span>
+            <div class="icon">⌁</div>
+            <h3>Transformation</h3>
+            <p>Modernisez vos processus et fédérez vos équipes autour d’une évolution durable et efficace.</p>
+            <a href="#contact">En savoir plus <b>→</b></a>
+          </article>
+
+          <article>
+            <span>03</span>
+            <div class="icon">◇</div>
+            <h3>Solutions sur mesure</h3>
+            <p>Bénéficiez d’accompagnements adaptés à votre réalité, vos objectifs et votre rythme de croissance.</p>
+            <a href="#contact">En savoir plus <b>→</b></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="apropos">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="shape"></div>
+          <div class="panel">
+            <small>Depuis 2026</small>
+            <strong>Construire<br>avec exigence</strong>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow dark"><i></i>À propos de nous</p>
+          <h2>Un partenaire exigeant, proche de vos <em>ambitions.</em></h2>
+          <p>
+            Chez Shidex Corp, nous croyons que les meilleures solutions naissent
+            de la compréhension fine des enjeux et de la confiance entre partenaires.
+          </p>
+          <div class="stats">
+            <div><strong>100<span>%</span></strong><small>engagement</small></div>
+            <div><strong>360<span>°</span></strong><small>vision globale</small></div>
+            <div><strong>1</strong><small>objectif : votre réussite</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow"><i></i>Parlons de votre projet</p>
+          <h2>Prêt à faire avancer vos <em>ambitions ?</em></h2>
+        </div>
+        <form action="mailto:contact@shidex-corp.com" method="post" enctype="text/plain">
+          <label>
+            Votre email
+            <input type="email" name="email" placeholder="nom@entreprise.com" required>
+          </label>
+          <button class="button white" type="submit">
+            Démarrer une conversation <span>↗</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <a class="brand" href="#top">
+        <span class="brand-mark">S</span>
+        <span>SHIDEX <strong>CORP</strong></span>
+      </a>
+      <p>© 2026 Shidex Corp.</p>
+      <a href="#top">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
